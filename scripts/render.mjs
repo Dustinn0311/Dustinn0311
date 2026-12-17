@@ -38,6 +38,7 @@ const JP = `'Hiragino Sans','Yu Gothic UI','Yu Gothic','Noto Sans JP','Noto Sans
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const r2 = (v) => Math.round(v * 100) / 100;
+const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 const hex = (i) => '0x' + i.toString(16).padStart(2, '0');
 
 function text(x, y, str, { size = 15, fill = C.body, font = SANS, weight, anchor, italic, raw } = {}) {
@@ -306,7 +307,7 @@ function activity(days) {
     out += text(cx, ROW2_H - 33, label, { size: 11.5, fill: C.muted, font: MONO });
   });
   const title = days.length
-    ? `GitHub activity, last 12 months: ${total} contributions over ${active} days, longest streak ${longest} days.`
+    ? `GitHub activity, last 12 months: ${plural(total, 'contribution')} over ${plural(active, 'day')}, longest streak ${plural(longest, 'day')}.`
     : 'GitHub activity (unavailable)';
   return doc(w, ROW2_H, title, frame(w, ROW2_H) + out);
 }
