@@ -1,0 +1,60 @@
+{
+  "name": "0xunmapped",
+  "github": "Dustinn0311",
+  "repo": "about-me",
+  "role": ["Software Engineer", "Luau & Systems"],
+  "location": "Vietnam",
+  "timezone": "UTC+7",
+  "discord": "0xunmapped",
+  "focus": ["luau", "low-level", "dev tooling"],
+
+  "about": [
+    "Just another developer who enjoys breaking limits, optimizing systems and building tools for the community.",
+    "Currently focused on Luau obfuscation, low-level engineering and the future of developer tools."
+  ],
+
+  "stack": [
+    { "icon": "rust", "label": "Rust" },
+    { "icon": "typescript", "label": "TypeScript" },
+    { "icon": "python", "label": "Python" },
+    { "icon": "luau", "label": "Luau" },
+    { "icon": "cplusplus", "label": "C++" },
+    { "icon": "nextdotjs", "label": "Next.js" },
+    { "icon": "tailwindcss", "label": "Tailwind" },
+    { "icon": "linux", "label": "Linux" },
+    { "icon": "git", "label": "Git" },
+    { "icon": "docker", "label": "Docker" }
+  ],
+
+  "projects": [
+    {
+      "name": "Luau Obfuscator",
+      "description": "Luau obfuscator built on advanced code transformations.",
+      "tags": ["luau", "obfuscation"],
+      "url": ""
+    },
+    {
+      "name": "BocchiReworked",
+      "description": "Roblox utility platform bundling a set of multipurpose tools.",
+      "tags": ["roblox", "luau"],
+      "url": ""
+    },
+    {
+      "name": "Dev Tools",
+      "description": "Small developer tools I reach for every day.",
+      "tags": ["tooling"],
+      "url": ""
+    }
+  ],
+
+  "learning": [
+    "Compilers & obfuscation",
+    "Computer architecture",
+    "AI accelerators & system design",
+    "Rust for performance-critical software"
+  ],
+
+  "status": "Open for collaboration, interesting projects and ideas.",
+  "quote": "Keep learning. Keep building.",
+  "farewell": "また、どこかで。"
+}
