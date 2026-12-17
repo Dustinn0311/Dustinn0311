@@ -14,44 +14,16 @@
   ],
 
   "stack": [
-    { "icon": "rust", "label": "Rust" },
-    { "icon": "typescript", "label": "TypeScript" },
-    { "icon": "python", "label": "Python" },
+    { "icon": "lua", "label": "Lua" },
     { "icon": "luau", "label": "Luau" },
-    { "icon": "cplusplus", "label": "C++" },
-    { "icon": "nextdotjs", "label": "Next.js" },
-    { "icon": "tailwindcss", "label": "Tailwind" },
     { "icon": "linux", "label": "Linux" },
-    { "icon": "git", "label": "Git" },
-    { "icon": "docker", "label": "Docker" }
-  ],
-
-  "projects": [
-    {
-      "name": "Luau Obfuscator",
-      "description": "Luau obfuscator built on advanced code transformations.",
-      "tags": ["luau", "obfuscation"],
-      "url": ""
-    },
-    {
-      "name": "BocchiReworked",
-      "description": "Roblox utility platform bundling a set of multipurpose tools.",
-      "tags": ["roblox", "luau"],
-      "url": ""
-    },
-    {
-      "name": "Dev Tools",
-      "description": "Small developer tools I reach for every day.",
-      "tags": ["tooling"],
-      "url": ""
-    }
+    { "icon": "python", "label": "Python" }
   ],
 
   "learning": [
+    "Luau VM & bytecode",
     "Compilers & obfuscation",
-    "Computer architecture",
-    "AI accelerators & system design",
-    "Rust for performance-critical software"
+    "Reverse engineering"
   ],
 
   "status": "Open for collaboration, interesting projects and ideas.",
